@@ -1,0 +1,17 @@
+---
+description: Use Docs/verified as the local source of truth for MCP protocol and Python SDK
+alwaysApply: true
+---
+
+# Verified MCP docs
+
+Before implementing or changing this MCP server, **read `Docs/verified/`**.
+
+User-marked canonical sources:
+
+- https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro
+- https://github.com/modelcontextprotocol/python-sdk
+
+Start with `Docs/verified/README.md` and `Docs/verified/SOURCES.md`. Prefer local snapshots over memory. If a snapshot is incomplete, fetch the canonical URL and update the snapshot in `Docs/verified/`.
+
+This project uses **MCP spec 2026-07-28** and **Python SDK v2**: `from mcp.server import MCPServer`, `@mcp.tool()`, `@mcp.resource(...)`. Do not use FastMCP / v1 APIs.

@@ -1,0 +1,21 @@
+# MCP protocol documentation index (2026-07-28)
+
+> Subset of https://modelcontextprotocol.io/llms.txt — use the 2026-07-28 docs, not older dated trees.
+
+- [What is MCP?](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro.md)
+- [Architecture overview](https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture.md)
+- [Understanding MCP servers](https://modelcontextprotocol.io/docs/2026-07-28/learn/server-concepts.md)
+- [Understanding MCP clients](https://modelcontextprotocol.io/docs/2026-07-28/learn/client-concepts.md)
+- [Versioning](https://modelcontextprotocol.io/docs/2026-07-28/learn/versioning.md)
+- [Connect to local MCP servers](https://modelcontextprotocol.io/docs/2026-07-28/develop/connect-local-servers.md)
+- [Connect to remote MCP servers](https://modelcontextprotocol.io/docs/2026-07-28/develop/connect-remote-servers.md)
+- [Build with Agent Skills](https://modelcontextprotocol.io/docs/2026-07-28/develop/build-with-agent-skills.md)
+- [Build an MCP server](https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server.md)
+- [Build an MCP client](https://modelcontextprotocol.io/docs/2026-07-28/develop/build-client.md)
+- [Client best practices](https://modelcontextprotocol.io/docs/2026-07-28/develop/clients/client-best-practices.md)
+- [SDKs](https://modelcontextprotocol.io/docs/2026-07-28/sdk.md)
+- [Authorization](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/authorization.md)
+- [Security best practices](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices.md)
+- [MCP Inspector](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector.md)
+- [Debugging](https://modelcontextprotocol.io/docs/2026-07-28/tools/debugging.md)
+- [Example servers](https://modelcontextprotocol.io/examples.md)
